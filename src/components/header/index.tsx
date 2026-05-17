@@ -1,4 +1,3 @@
-import { Image } from "expo-image";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
 export default function header() {
@@ -14,7 +13,6 @@ export default function header() {
             </View>
             <View style={styles.row}>
                 <Pressable style={[styles.commonButton, styles.primaryButton]}>
-                    <Image source={require("./lightning.png")} style={styles.primaryButtonIcon}></Image>
                     <Text style={styles.TextButton}>Open Court Borard</Text>
                 </Pressable>
                 <Pressable style={[styles.commonButton, styles.secondaryButton]}>
